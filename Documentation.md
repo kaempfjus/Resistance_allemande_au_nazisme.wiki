@@ -1,6 +1,6 @@
 Voici des liens vers de la documentation, qui permet de comprendre ce qu'était la résistance allemande au nazisme et de quelle façon les résistants agissaient. 
 
-https://fr.wikipedia.org/wiki/Résistance_intérieure_au_nazisme
+[wikipédia] (https://fr.wikipedia.org/wiki/Résistance_intérieure_au_nazisme)
 
 https://www.geo.fr/histoire/ces-allemands-qui-s-opposerent-au-nazisme-1920-1933-161397
 
