@@ -14,11 +14,10 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Nationalité(s)
 * Causes du décès
 * Formation
-* Métier 
+
 
 **Partis politiques**
 * Idéologies 
-* Leaders
 * Date de la fondation et de la disparition
 
 
@@ -35,6 +34,8 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Personne est membre du parti politique
 * Personne est membre de organisation 
 * Personne a été dans camp de concentration 
+* Personne est leader du parti politique 
+* Personne est métier 
 
 
 # Listes des personnes 
