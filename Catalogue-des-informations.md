@@ -9,12 +9,13 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Nationalité(s)
 * Causes du décès
 
+**Métier**
+
+**Formation**
 
 **Partis politiques**
 * Idéologies 
 * Date de la fondation et de la disparition
-
-
 
 **Autres organisations**
 
