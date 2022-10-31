@@ -6,5 +6,5 @@ Voici des liens vers de la documentation, qui permet de comprendre ce qu'était 
 
 [L'opposition allemande contre hitler (PDF)](https://www.jstor.org/stable/pdf/25731955.pdf?refreqid=excelsior%3Aa59bad32df92c4cd69723aa9be0ae23e&ab_segments=&origin=&acceptTC=1)
 
-[PDF](https://journals.openedition.org/trema/730?lang=en)
+[“L’autre Allemagne”, la résistance intérieure au nazisme, un aspect particulier des manuels d’Histoire allemands publiés depuis 1950 (PDF)](https://journals.openedition.org/trema/730?lang=en)
 
