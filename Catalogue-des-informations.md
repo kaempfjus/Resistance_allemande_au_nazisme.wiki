@@ -4,12 +4,11 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 
 **Personnes**
 * Date de décès
-* Lieu d'habitation
 * Nationalité(s)
 * Causes du décès
 
 **Naissance**
-*date 
+* date 
 
 **Lieu géographique**
 
@@ -36,5 +35,6 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Personne est leader de parti
 * Personne est métier 
 * Personne est formation 
-* Naissance à lieu
-* Camp de concentration de lieu 
+* Naissance à lieu géographique
+* Camp de concentration de lieu géographique
+* Personne habite à lieu géographique 
