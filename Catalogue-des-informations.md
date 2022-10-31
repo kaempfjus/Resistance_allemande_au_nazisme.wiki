@@ -3,11 +3,15 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 ## Objets et propriétés
 
 **Personnes**
-* Date de naissance et de décès
-* Lieu de naissance
+* Date de décès
 * Lieu d'habitation
 * Nationalité(s)
 * Causes du décès
+
+**Naissance**
+*date 
+
+**Lieu géographique**
 
 **Métier**
 
@@ -20,7 +24,7 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 **Autres organisations**
 
 **Camps de concentration**
-* Lieu 
+
 
 
 ## Liens entres les objets
@@ -32,3 +36,5 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Personne est leader de parti
 * Personne est métier 
 * Personne est formation 
+* Naissance à lieu
+* Camp de concentration de lieu 
