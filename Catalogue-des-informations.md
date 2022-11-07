@@ -3,20 +3,42 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 ## Objets et propriétés
 
 **Personnes**
+* Nom
+* Définition
+* Genre
 * Date de décès
 * Nationalité(s)
 * Causes du décès
 
+**Appellation**
+* Nom
+
 **Naissance**
 * date 
 
+**Union**
+* Date du début
+* Date de fin
+
+**Type d'union**
+* Nom
+* Définition 
+
 **Lieu géographique**
+* Date
+* Définition
+* Longitude 
+* Latitude 
+
 
 **Métier**
+* Nom 
+* Définition 
 
 **Formation**
 
 **Partis politiques**
+* Nom
 * Idéologies 
 * Date de la fondation
 * Date de la disparition
@@ -30,6 +52,7 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 ## Liens entres les objets
 
 * Personne est membre de la même famille que personne
+* Personne est appelé appellation 
 * Personne est membre du parti politique
 * Personne est membre de organisation 
 * Personne a été dans camp de concentration 
@@ -37,5 +60,8 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Personne est métier 
 * Personne est formation 
 * Naissance à lieu géographique
+* Naissance donne naissance à personne
+* Naissance découle de union
+* Type d'union à union  
 * Camp de concentration de lieu géographique
 * Personne habite à lieu géographique 
