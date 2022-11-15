@@ -1,0 +1,2 @@
+A travers ce projet, je souhaite m'intéresser aux résistants allemands au nazisme. Ce travail nous permettra d'établir les liens entre les différentes personnes et organisations, afin de voir dans quelles mesures certaines caractéristiques ont pu être déterminantes dans le parcours des personnes listées. 
+
