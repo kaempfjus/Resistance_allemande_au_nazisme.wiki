@@ -44,6 +44,8 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Date de la disparition
 
 **Autres organisations**
+* Nom
+* Définition 
 
 **Camps de concentration**
 
