@@ -5,7 +5,7 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 **Personnes**
 * Nom
 * Définition
-* Genre
+* Genre (homme ou femme) 
 * Date de décès
 * Nationalité(s)
 * Causes du décès
