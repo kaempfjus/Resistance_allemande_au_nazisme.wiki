@@ -2,7 +2,7 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 
 ## Objets et propriétés
 
-**Personnes**
+**Personne**
 * Nom
 * Définition
 * Genre (homme ou femme) 
@@ -12,23 +12,32 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 
 **Appellation**
 * Nom
+* Type de nom (surnom, nom de code, nom de combat,...)
+* Langue (dans quelle langue cette appellation apparait)
+* sources
 
 **Naissance**
-* date 
+* Date 
+* Sources
 
 **Union**
 * Date du début
 * Date de fin
+* Sources
 
 **Type d'union**
 * Nom
 * Définition 
 
 **Lieu géographique**
-* Date
+* Nom
 * Définition
 * Longitude 
 * Latitude 
+
+**Type de lieu géographique**
+* Nom
+* Définition 
 
 
 **Métier**
