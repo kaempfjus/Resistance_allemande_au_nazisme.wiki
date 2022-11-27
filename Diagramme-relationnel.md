@@ -3,4 +3,12 @@
 
 Sur ce diagramme, nous pouvons observer les différentes classes que nous allons étudier, ainsi que les relations qui les lient. 
 
-Nous voyons qu'une personne de la classe "Person", qui est une _persistant item_, puisque qu'elle sera la même personne toute sa vie, peut être nommée de différentes manières. Une personne peut donc avoir différentes appellations. Il y a donc une relation 1 à n entre "Person" et "Appellation", qui est une _temporal entity_. 
+Nous voyons qu'une personne de la classe "Person", qui est un _persistant item_, puisque qu'elle sera la même personne toute sa vie, peut être nommée de différentes manières. Une personne peut donc avoir différentes appellations. Il y a donc une relation 1 à n entre "Person" et "Appellation", car une personne peut être nommée de plusieurs manières, alors qu'une appellation ne peut être reliée qu'à une seule personne. La classe "Appellation" est une _temporal entity_, puisque ces appellations peuvent exister à un moment, mais ne pas exister avant ou après ce moment.
+
+Une personne habite également dans un lieu. Il y a donc une relation n à 1 entre la classe "Person" et la classe "Geographical place", puisqu'une personne n'habite que dans un seul lieu, alors qu'un lieu peut être l'endroit d'habitation de plusieurs personnes. La classe "Geographical place" est également un _persistant item_, puisqu'un lieu reste le même tout le temps. 
+
+Dans le contexte de l'étude des résistants allemands au nazisme, une personne peut avoir été arrêtée pour ses activités et même avoir été emmenée dans un camp de concentration. C'est pourquoi nous observons une relation n à n entre la classe "Person" et la classe "Concentration camp", qui est ??????????????. En effet, plusieurs personnes peuvent avoir été dans le même camp et une personne peut avoir été dans plusieurs camps. 
+
+Afin d'établir les liens qui lient les différentes personnes de notre recherche, il est intéressant de connaitre les liens familiaux entre les résistants. C'est pourquoi la relations n à n relie la classe "Person" à elle-même. En effet, plusieurs personnes peuvent être de la même famille qu'une personne et une personne peut être de la même famille que plusieurs autres personnes. 
+
+De plus, dans ce contexte, les personnes que nous étudions sont très souvent engagées politiquement. C'est pourquoi 
