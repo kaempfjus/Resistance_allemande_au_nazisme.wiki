@@ -19,5 +19,5 @@ De plus, dans ce contexte, les personnes que nous étudions sont très souvent e
 Une personne a forcément un lieu et une date de naissance. Ceci est représenté par la classe "Birth", qui est ????? et ses différentes relations. Une seule naissance amène à la vie une ou plusieurs personnes, ce qui est représenté par l relation 1 à n entre la classe "Birth" et la classe "Personne". 
 Le fait qu'une personne naisse dans un lieu est représenté par a relation n à 1 entre la classe "Birth" et la classe "Geographical place". Cette relation montre que plusieurs naissances peuvent avoir lieu dans un même endroit.
 De plus, une naissance est forcément le fruit d'une union entre deux personnes. Ceci est représenté par la relation n à 1 entre la classe "Birth" et la classe "Union". En effet, plusieurs naissances peuvent être le fruit d'une seule union, mais une naissance ne peut pas venir de plusieurs unions. 
-Ces unions peuvent être de type différents 
+Ces unions peuvent être de type différents, c'est pourquoi il y a une relation 1 à n entre la classe "Union type" et la classe "Union". Un type d'union peut être celui de plusieurs unions, alors qu'une union n'appartient qu'à un seul type. 
 
