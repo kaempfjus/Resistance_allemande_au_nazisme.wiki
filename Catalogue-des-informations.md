@@ -26,7 +26,7 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Sources
 
 **Type d'union**
-* Nom
+* Nom (par exemple : mariage, relation cachée,...)
 * Définition 
 
 **Lieu géographique**
