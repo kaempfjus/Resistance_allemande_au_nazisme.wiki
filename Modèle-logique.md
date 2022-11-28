@@ -2,7 +2,7 @@ Le modèle logique présente ??
 
 Classes: 
 
-* person (pk_person, name, definition, gender, death_date, notes, fk_birth)
+* person (__pk_person__, name, definition, gender, death_date, notes, fk_birth)
 * appellation (pk_appellation, pk_person, name, sources, notes)
 * bith (pk_birth, date, fk_geographical_place, fk_union, sources, notes)
 * concentration_camp (pk_concentration_camp, name, notes)
