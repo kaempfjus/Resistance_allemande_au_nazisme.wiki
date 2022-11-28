@@ -26,7 +26,7 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Sources
 
 **Type d'union**
-* Nom (par exemple : mariage, relation cachée,...)
+* Nom (mariage, relation cachée,...)
 * Définition 
 
 **Lieu géographique**
@@ -52,12 +52,16 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Date de la fondation
 * Date de la disparition
 
-**Autres organisations**
+**Organisations**
 * Nom
 * Définition 
 
 **Camps de concentration**
+* Nom
 
+**Naissance**
+* Date
+* Sources
 
 
 ## Liens entres les objets
