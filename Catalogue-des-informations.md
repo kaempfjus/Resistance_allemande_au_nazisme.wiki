@@ -39,12 +39,9 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Nom (ville, camp de concentration,...)
 * Définition 
 
-
 **Métier**
 * Nom 
 * Définition 
-
-**Formation**
 
 **Partis politiques**
 * Nom
