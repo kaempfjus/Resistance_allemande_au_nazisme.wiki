@@ -56,9 +56,6 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 **Camps de concentration**
 * Nom
 
-**Naissance**
-* Date
-* Sources
 
 
 ## Liens entres les objets
