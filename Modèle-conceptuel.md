@@ -7,7 +7,7 @@ Nous voyons qu'une personne de la classe "Person", qui est un _persistant item_,
 
 Une personne habite également dans un lieu. Il y a donc une relation n à 1 entre la classe "Person" et la classe "Geographical place", puisqu'une personne n'habite que dans un seul lieu, alors qu'un lieu peut être l'endroit d'habitation de plusieurs personnes. La classe "Geographical place" est également un _persistant item_, puisqu'un lieu reste le même tout le temps. 
 
-Dans le contexte de l'étude des résistants allemands au nazisme, une personne peut avoir été arrêtée pour ses activités et même avoir été emmenée dans un camp de concentration. C'est pourquoi nous observons une relation n à n entre la classe "Person" et la classe "Concentration camp", qui est ??????????????. En effet, plusieurs personnes peuvent avoir été dans le même camp et une personne peut avoir été dans plusieurs camps. 
+Dans le contexte de l'étude des résistants allemands au nazisme, une personne peut avoir été arrêtée pour ses activités et même avoir été emmenée dans un camp de concentration. C'est pourquoi nous observons une relation n à n entre la classe "Person" et la classe "Concentration camp", qui est _persistant item_. En effet, plusieurs personnes peuvent avoir été dans le même camp et une personne peut avoir été dans plusieurs camps. 
 Un camp de concentration se trouve également dans un lieu, c'est pourquoi nous pouvons observer une relation 1 à 1 entre la classe "Concentration camp" et "Geographical place". Un camp se trouve à un seul lieu et dans un lieu se trouve qu'un seul camp.
 
 Comme un lieu géographique ????????????????
