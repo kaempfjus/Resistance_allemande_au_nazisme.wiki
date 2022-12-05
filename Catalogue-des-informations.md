@@ -53,9 +53,8 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Nom
 * Définition 
 
-**Camps de concentration**
-* Nom
-
+**Internement**
+* Définition
 
 
 ## Liens entres les objets
