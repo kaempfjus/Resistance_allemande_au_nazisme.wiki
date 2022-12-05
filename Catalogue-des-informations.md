@@ -74,3 +74,4 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Internement est localisé à lieu géographique
 * Personne habite à lieu géographique 
 * Lieu géographique est de type 
+* Organisation est localisé à lieu géographique 
