@@ -36,7 +36,7 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Latitude 
 
 **Type de lieu géographique**
-* Nom
+* Nom (ville, camp de concentration,...)
 * Définition 
 
 
