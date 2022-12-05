@@ -67,10 +67,10 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Personne a été dans camp de concentration 
 * Personne est leader de parti
 * Personne est métier 
-* Personne est formation 
 * Naissance à lieu géographique
 * Naissance donne naissance à personne
 * Naissance découle de union
 * Type d'union à union  
-* Camp de concentration de lieu géographique
+* Internement est localisé à lieu géographique
 * Personne habite à lieu géographique 
+* Lieu géographique est de type 
