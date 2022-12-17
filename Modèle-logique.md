@@ -2,7 +2,7 @@ Le modèle logique présenté ci-dessous est a transcription de la base de donn�
 
 Classes: 
 
-* person (_pk_person_, name, definition, gender, death_date, _fk_birth_, nationality, cause_of_death, _fk_political_party_, _fk_geographical_place_)
+* person (<u>_pk_person_</u>, name, definition, gender, death_date, _fk_birth_, nationality, cause_of_death, _fk_political_party_, _fk_geographical_place_)
 * appellation (_pk_appellation_, _fk_person_, name, sources, name_type, language)
 * bith (_pk_birth_, date, _fk_geographical_place_, _fk_union_, sources)
 * internment (_pk_internment_, definition)
