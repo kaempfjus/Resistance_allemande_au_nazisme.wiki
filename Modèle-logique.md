@@ -20,6 +20,8 @@ Classes:
 Relations: 
 
 * tags_organisation (<u>_fk_tag_</u>, <u>_fk_organisation_</u>, <u>_pk_tags_organisation_</u>)
-* tags_person (<u>_fk_person_</u>, <u>_fk_tag_</u>, <u>_pk_tag_person_</u>)
-
+* tags_person (<u>_fk_person_</u>, <u>_fk_tag_</u>, <u>_pk_tags_person_</u>)
+* is_pursuit_by (<u>_pk_is_puirsuit_by_<u/>, <u>_fk_person_</u>, <u>_fk_pursuit_</u>)
+* was_in (<u>_pk_was_in<u/>, <u>_fk_person_<u/>, <u>_internement_<u/>)
+* is_a_member_of_the_same_family_as (<u>_is_a_member_of_the_same_family_as_<u/>, <u>_fk_person_1_<u/>, <u>_fk_person_2_<u/>)
  
