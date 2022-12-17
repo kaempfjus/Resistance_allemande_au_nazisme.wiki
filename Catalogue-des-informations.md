@@ -56,16 +56,21 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 **Internement**
 * Définition
 
+**Tag**
+* Nom
+* Définition 
+
+**Pursuit**
+* Date de début
+* Date de fin
+* Sources
+
 
 ## Liens entres les objets
 
 * Personne est membre de la même famille que personne
 * Personne est appelé appellation 
-* Personne est membre du parti politique
-* Personne est membre de organisation 
-* Personne a été dans camp de concentration 
-* Personne est leader de parti
-* Personne est métier 
+* Personne a été interné
 * Naissance à lieu géographique
 * Naissance donne naissance à personne
 * Naissance découle de union
