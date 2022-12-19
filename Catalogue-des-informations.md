@@ -4,14 +4,14 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 
 **Personne**
 * Nom
-* Définition
+* Définition 
 * Genre (homme ou femme) 
 * Date de décès
 * Nationalité(s)
 * Causes du décès
 
 **Appellation**
-* Nom
+* Nom (la manière dont une personne peut être appelée autrement) 
 * Type de nom (surnom, nom de code, nom de combat,...)
 * Langue (dans quelle langue cette appellation apparait)
 * sources
@@ -31,7 +31,7 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 
 **Lieu géographique**
 * Nom
-* Définition
+* Définition 
 * Longitude 
 * Latitude 
 
