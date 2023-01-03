@@ -11,8 +11,8 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Causes du décès
 
 **Appellation**
-* Nom (la manière dont une personne peut être appelée autrement) 
-* Type de nom (surnom, nom de code, nom de combat,...)
+* Nom (la manière dont une personne peut être appelée) 
+* Type de nom (nom officiel, surnom, nom de code, nom de combat,...)
 * Langue (dans quelle langue cette appellation apparait)
 * sources
 
@@ -43,14 +43,12 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Nom 
 * Définition 
 
-**Partis politiques**
-* Nom
-* Idéologies 
-* Date de la fondation
-* Date de la disparition
-
 **Organisations**
-* Nom
+* Nom 
+* Définition (s'il s'agit d'un parti politique, d'une organisation d'un autre genre,...)
+
+**Rôle**
+* Nom (leader, membre, président, secrétaire,...) 
 * Définition 
 
 **Internement**
