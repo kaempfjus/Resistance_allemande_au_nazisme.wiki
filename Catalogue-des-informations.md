@@ -76,5 +76,4 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Type d'union à union  
 * Internement est localisé à lieu géographique
 * Personne habite à lieu géographique 
-* Lieu géographique est de type 
 * Organisation est localisé à lieu géographique 
