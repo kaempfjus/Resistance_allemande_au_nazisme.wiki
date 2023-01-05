@@ -1,4 +1,5 @@
-![Capture d’écran 2023-01-03 à 10 31 03](https://user-images.githubusercontent.com/114913847/210331382-b6f8042f-903a-4f83-bb2b-ec71c61be5fb.png)
+![Capture d’écran 2023-01-05 à 17 11 34](https://user-images.githubusercontent.com/114913847/210827514-cc30ce45-c1b5-4ea1-b366-5c3253dd1863.png)
+
 
 
 Sur ce diagramme, qui est une représentation de notre monde, celui des résistants allemands au nazisme, nous pouvons observer les différentes classes que nous allons étudier, ainsi que les relations qui les lient. 
