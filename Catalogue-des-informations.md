@@ -39,6 +39,11 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Nom (ville, camp de concentration,...)
 * Définition 
 
+**Use of place**
+* Date de début
+* Date de fin
+* Sources
+
 **Métier**
 * Nom 
 * Définition 
@@ -53,10 +58,6 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 
 **Internement**
 * Définition
-
-**Tag**
-* Nom
-* Définition 
 
 **Pursuit**
 * Date de début
