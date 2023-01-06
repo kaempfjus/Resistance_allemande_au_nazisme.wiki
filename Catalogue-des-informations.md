@@ -75,5 +75,4 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Naissance découle de union
 * Type d'union à union  
 * Internement est localisé à lieu géographique
-* Personne habite à lieu géographique 
-* Organisation est localisé à lieu géographique 
+* Personne habite à lieu géographique  
