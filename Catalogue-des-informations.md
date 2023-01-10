@@ -46,7 +46,7 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Nom 
 * Définition 
 
-**Organisations**
+**Organisation**
 * Nom 
 * Définition (s'il s'agit d'un parti politique, d'une organisation d'un autre genre,...)
 
@@ -57,10 +57,6 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 **Internement**
 * Définition
 
-**Pursuit**
-* Date de début
-* Date de fin
-* Sources
 
 
 ## Liens entres les objets
