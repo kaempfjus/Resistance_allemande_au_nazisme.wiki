@@ -66,3 +66,4 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Personne a métier (représenté avec une temporalité) 
 * Personne est membre d'une organisation (représenté avec une temporalité) 
 * Personne a rôle dans une organisation (représenté avec une temporalité) 
+* Lieu géographique est de type lieu géographique 
