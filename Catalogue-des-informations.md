@@ -37,11 +37,6 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Nom (ville, camp de concentration,...)
 * Définition 
 
-**Use of place**
-* Date de début
-* Date de fin
-* Sources
-
 **Métier**
 * Nom 
 * Définition 
@@ -54,8 +49,8 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 * Nom (leader, membre, président, secrétaire,...) 
 * Définition 
 
-**Internement**
-* Définition
+**Type d'internement**
+* Nom (prison, camp de concentration,...) 
 
 
 
@@ -63,9 +58,11 @@ Dans ce catalogue, nous allons lister les objets que nous allons traiter, ainsi 
 
 * Personne est membre de la même famille que personne
 * Personne est appelé appellation 
-* Personne a été interné
+* Personne a été interné dans un lieu (représenté avec une temporalité) 
 * Naissance à lieu géographique
 * Naissance donne naissance à personne
 * Naissance découle de union
 * Type d'union à union  
-* Internement est localisé à lieu géographique
+* Personne a métier (représenté avec une temporalité) 
+* Personne est membre d'une organisation (représenté avec une temporalité) 
+* Personne a rôle dans une organisation (représenté avec une temporalité) 
