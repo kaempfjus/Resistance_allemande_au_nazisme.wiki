@@ -1,4 +1,4 @@
-select *
+        select *
 	where {
 	?s ?p <http://de.dbpedia.org/resource/Kategorie:Person_(Widerstand_gegen_den_Nationalsozialismus)>}
 
