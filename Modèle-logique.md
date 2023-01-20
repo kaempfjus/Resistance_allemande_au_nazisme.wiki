@@ -5,7 +5,7 @@ Classes:
 * person (<u>_pk_person_</u>, name, definition, gender, death_date, <u>_fk_birth_</u>, nationality, cause_of_death)
 * appellation (<u>_pk_appellation_</u>, <u>_fk_person_</u>, name, sources, name_type, language)
 * birth (<u>_pk_birth_</u>, date, <u>_fk_geographical_place_</u>, <u>_fk_union_</u>, sources)
-* internment (<u>_pk_internment_</u>, definition)
+* internment (<u>_pk_internment_</u>, begin_date, end_date, <u>_fk_geographical_place_<u>, <u>_fk_internment_type_<u>, <u>_fk_person_<u>)
 * geographical_place (<u>_pk_geographical_place_</u>, name, definition)
 * geographic_place_type (<u>_pk_ geographic_place_type_</u>, name, definition)
 * occupation (<u>_pk_occupation_</u>, name, definition)
