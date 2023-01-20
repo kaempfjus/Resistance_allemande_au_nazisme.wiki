@@ -15,10 +15,11 @@ Classes:
 * pursuit (<u>_pk_pursuit_</u>, <u>_fk_occupation_</u>, <u>_fk_organisation_</u>, <u>_fk_role_</u>, <u>_fk_person_</u>, begin_date, end_date, sources)
 * role (<u>_pk_role_</u>, name, definition)
 * use_of_place (<u>_pk_use_of_place_</u>, <u>_fk_geographical_place_</u>, <u>_fk_geographic_place_type_</u>, begin_date, end_date, 
+* membership (<u>_pk_member_ship_<u>, begin_date, end_date, sources, <u>_fk_person_<u>, <u>_fk_role_<u>, <u>_organisation_<u>)
+* internment_type (<u>_pk_internment_type_<u>, name)
 
 
 Relations: 
 
-* was_in (<u>_pk_was_in<u/>, <u>_fk_person_<u/>, <u>_internement_<u/>)
 * is_a_member_of_the_same_family_as (<u>_is_a_member_of_the_same_family_as_<u/>, <u>_fk_person_1_<u/>, <u>_fk_person_2_<u/>)
  
