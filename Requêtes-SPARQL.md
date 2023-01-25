@@ -1,3 +1,5 @@
+Ces requêtes servent à exploiter le web sémantiques, à interroger des listes sur wikipedia par exemple.        
+
         select *
 	where {
 	?s ?p <http://de.dbpedia.org/resource/Kategorie:Person_(Widerstand_gegen_den_Nationalsozialismus)>}
